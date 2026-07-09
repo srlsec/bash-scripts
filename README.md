@@ -1,9 +1,7 @@
 ### Install Basic Tools
 ```
-sudo apt install traceroute
-sudo apt install iputils-ping
-sudo apt install net-tools
-sudo apt install putty
+sudo apt install traceroute putty iputils-ping net-tools -y
+sudo apt install linssid -y 
 ```
 ### Check System Information
 ```
