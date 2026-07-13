@@ -17,7 +17,7 @@ wget https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/dialu
 ```
 ### Install Google chrome
 ```
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/chrome-install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/chrome-install.sh | sed 's/\r$//' |   bash
 ```
 ### TFTP Server Installation and Configuration
 ```
