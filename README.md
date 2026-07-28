@@ -114,7 +114,7 @@ curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/
 
 ### Install Linphone
 ```
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/install-packet-tracer.sh | sed 's/\r$//' | sudo bash
+curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/install-linphone.sh | sed 's/\r$//' | sudo bash
 ```
 
 ### Install VS Code
