@@ -94,6 +94,15 @@ curl -fsSL https://tailscale.com/install.sh | sh
 ```
 curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/mobaxterm-install.sh | sed 's/\r$//' | bash
 ```
+### Install Xshell (required wine)
+```
+sudo apt install -y megatools
+
+run as local user
+
+megadl https://mega.nz/file/ZPJGhS5J#Gy0vkb7Um3NFr49NySnB0jIME6lyNEpO9C0kZApcXDQ
+wine Xshell-8.0.0099.exe
+```
 ### Microsoft Teams
 ```
 sudo snap install teams-for-linux
