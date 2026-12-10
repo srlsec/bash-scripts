@@ -168,5 +168,10 @@ sudo apt update && sudo apt upgrade -y && sudo apt install qemu-kvm libvirt-daem
 ```
 curl -fsSL https://pkgs.netbird.io/install.sh | sudo bash
 ```
+### Run DWService
+```
+https://site009.dwservice.net/app/agent/4/installer/dwagent.sh
+
+```
 
 
