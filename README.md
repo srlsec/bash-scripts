@@ -172,6 +172,9 @@ curl -fsSL https://pkgs.netbird.io/install.sh | sudo bash
 ```
 https://site009.dwservice.net/app/agent/4/installer/dwagent.sh
 
+Open downloads folder > right click to open terminal
+chmod +X dwagent.sh
+./dwagent.sh
 ```
 
 
